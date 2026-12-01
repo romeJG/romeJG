@@ -1,17 +1,17 @@
 {
   "username": "romeJG",
-  "generated_at": "2026-11-29T22:22:28Z",
+  "generated_at": "2026-12-01T06:18:47Z",
   "range": {
     "start": "2019-01-01",
-    "end": "2026-11-29"
+    "end": "2026-12-01"
   },
-  "total_contributions": 10246,
-  "active_days": 848,
+  "total_contributions": 10255,
+  "active_days": 850,
   "avg_per_active_day": 12.1,
   "current_streak": {
-    "length": 2,
+    "length": 4,
     "start": "2026-11-28",
-    "end": "2026-11-29"
+    "end": "2026-12-01"
   },
   "longest_streak": {
     "length": 103,
@@ -401,7 +401,11 @@
     },
     {
       "month": "2026-11",
-      "total": 226
+      "total": 229
+    },
+    {
+      "month": "2026-12",
+      "total": 6
     }
   ],
   "days": [
@@ -11964,6 +11968,14 @@
     {
       "date": "2026-11-29",
       "count": 24
+    },
+    {
+      "date": "2026-11-30",
+      "count": 3
+    },
+    {
+      "date": "2026-12-01",
+      "count": 6
     }
   ]
 }
